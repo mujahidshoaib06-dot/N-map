@@ -63,7 +63,7 @@ nslookup google.com
 
 **Screenshot**
 
-![DNS lookup using nslookup](assets/01-dns-lookup-nslookup.webp)
+![DNS lookup using nslookup](assets/01-dns-lookup-nslookup.jpg)
 
 > DNS answers can vary by resolver, location, and time. The addresses shown here are the output captured in this lab, not a permanent list of Google IP addresses.
 
@@ -84,7 +84,7 @@ nmap --version
 
 **Screenshot**
 
-![Nmap version output](assets/02-nmap-version.webp)
+![Nmap version output](assets/02-nmap-version.jpg)
 
 ### 3. Host Discovery
 
@@ -105,7 +105,7 @@ nmap -sn 192.179.20.100
 
 **Screenshot**
 
-![Nmap host discovery result](assets/03-host-discovery.webp)
+![Nmap host discovery result](assets/03-host-discovery.jpg)
 
 ### 4. Aggressive Scan
 
@@ -128,7 +128,7 @@ nmap -A 192.179.20.100
 
 **Screenshot**
 
-![Nmap aggressive scan result](assets/04-aggressive-scan.webp)
+![Nmap aggressive scan result](assets/04-aggressive-scan.jpg)
 
 ### 5. UDP Scan — Top 20 Ports
 
@@ -171,7 +171,7 @@ The screenshot reports these UDP ports as `open|filtered`:
 
 **Screenshot**
 
-![Nmap UDP top ports scan](assets/05-udp-top-ports-scan.webp)
+![Nmap UDP top ports scan](assets/05-udp-top-ports-scan.jpg)
 
 ---
 
